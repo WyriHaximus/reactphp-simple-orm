@@ -17,7 +17,7 @@ permissions:
 jobs:
   release-managment:
     name: Create Release
-    uses: WyriHaximus/github-workflows/.github/workflows/package-release-managment.yaml@main
+    uses: WyriHaximus/github-workflows/.github/workflows/package-release-managment.yaml@2053134a684b1a1f23b8329fb767e0e1a6e650b2 # main
     with:
       milestone: ${{ github.event.milestone.title }}
       description: ${{ github.event.milestone.title }}
